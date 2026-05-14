@@ -1,9 +1,24 @@
-<strong> **DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. ** </strong>
+# Body Fat Prediction Model
+This is a machine learning application for predicting body fat percentage from a range of physical characteristics and measurements.
 
-# WESTERN GOVERNORS UNIVERSITY
+## Requirements
 
-## D683 – ADVANCED AI AND ML
+### Software
+- Python 3.x
+- Visual Studio Code
+- Jupyter Notebook
+- pandas
+- scikit-learn
 
-Welcome to Advanced AI and ML!
+### Hardware
+- Modern computer capable of running Python applications
+- Minimum of 8GB RAM recommended
 
-For specific task instructions and requirements for this assessment, please refer to the course page.
+## Instructions to run the application
+- Clone the GitLab repository with HTTPS URL
+- Open the project folder in Visual Studio Code
+- Create and activate a Python environment
+- Install required libraries using the following command in the terminal:
+   % pip install pandas scikit-learn jupyter
+- Open the bodyfat_model.ipynb notebook file
+- Run each cell sequentially
